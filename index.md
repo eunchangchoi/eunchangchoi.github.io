@@ -150,7 +150,7 @@ title: "Eun-Chang Choi 최은창"
 ▪ ‘Medical Misinformation and Scientific Uncertainty: COVID-19, Ebola & HIV/AIDS’,Korea Society of Internet Ethics Conference<br>
 ▪ <a href="https://www.slideshare.net/EunChangChoi/internet-meme-warfare-political-propaganda-commercial-ads-copyright-lawsuits"> ‘Internet Memes Warfare: Political Campaigns, Ads and Copyrights’</a> Korean Cybercomm Academic Society (June 2020)<br>
 ▪ ‘How Misinformation Obstruct Public Health Measures during Pandemics’, School of Public Health, Yonsei Univ (March. 2020)<br>
-▪ Invited Talk ‘Data Governance and Regulation for Sustainable Smart Cities’, Alexander von Humboldt Institut (HIIG) Berlin (Oct. 2020)<br>
+▪ Invited Talk ‘Data Governance and Regulation for Sustainable Smart Cities’, Alexander von Humboldt Institut, Berlin (Oct. 2020)<br>
 ▪ <a href="https://bit.ly/36qHFoj">‘The Risk Perception of AI’</a>, Korean Association for AI & Law (KAAIL) AI Policy Forum & Microsoft Korea (Oct.2019) <br>
 ▪ <a href="https://clawar.org/wp-content/uploads/2019/11/ICRES2019_p64_paper_4.pdf">"The Making of South Korea’s Robot Ethics Charter"</a>, <a href="https://clawar.org/conference-proceedings/icres-conference/icres-2019-proceedings/"> International Conference on Robot Ethics and Standards</a>, London, UK (2019)<br>
 ▪ <a href= "https://www.intgovforum.org/multilingual/content/igf-2019-ws-182-data-governance-for-smarter-city-mobility">‘Data Governance for Smarter City Mobility’</a>  <a href="https://digitallibrary.un.org/record/3907309?ln=en">, 2019 UN Internet Governance Forum, Berlin</a> Germany (2019)<br> 
